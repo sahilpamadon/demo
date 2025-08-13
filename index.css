@@ -1,0 +1,215 @@
+ * {
+      box-sizing: border-box;
+      font-family: 'Inter', sans-serif;
+    }
+    body{
+      background-color: rgba(152, 201, 201, 0.285);
+    }
+    /* header Section start */
+
+    
+    header {
+       margin: 0;
+      padding: 40px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 80vh;
+    }
+    .card-left-text {
+      position: absolute;
+      top: 44%;
+      left: 10%;
+      transform: translate(-50%, -50%);
+      text-align: center;
+      background-color: #ffffff;
+      box-shadow: 0 6px 24px rgba(0, 0, 0, 0.1);
+      padding:10px 15px;
+      border-radius: 20px;
+      font-size: 20px;
+      font-weight: 700;
+      z-index: -1;
+      cursor: pointer;
+    }
+    .card-right-text{
+      position: absolute;
+      top: 44%;
+      right:1%;
+      transform: translate(-50%, -50%);
+      text-align: center;
+      background-color: #ffffff;
+      box-shadow: 0 6px 24px rgba(0, 0, 0, 0.1);
+      padding:10px 15px;
+      border-radius: 20px;
+      font-size: 20px;
+      font-weight: 700;
+      z-index: -1;
+
+    }
+    .card-container {
+      position: relative;
+      background: #ffffff;
+      border-radius: 16px;
+      box-shadow: 0 6px 24px rgba(0, 0, 0, 0.05);
+      padding: 24px;
+      width: 400px;
+      z-index: -2;
+      border: 8px solid white;
+      cursor: pointer;
+    }
+
+    .profile-header {
+      display: flex;
+      align-items: center;
+      margin-bottom: 12px;
+    }
+
+    .profile-image {
+      width: 90px;
+      height: 90px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-right: 16px;
+     
+    
+     
+    }
+    .profile-image-container{
+      position: relative;
+      top: 35px;
+      border: 5px solid white;
+      box-shadow: 0 6px 24px rgba(0, 0, 0, 0.05);
+
+    }
+    .profile-bg{
+      position: absolute;
+    left: 0;
+    top: 0;
+      width: 100%;
+      height: 110px;
+      background-color: rgba(175, 238, 238, 0.776);
+      border-radius: 16px 16px 0 0;
+      z-index: -1;
+    }
+
+    .profile-info {
+      display: flex;
+      flex-direction: column;
+      margin-top: 50px;
+    }
+
+    .name {
+      font-size: 18px;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .title {
+      font-size: 14px;
+      color: #555;
+    }
+
+    .stats {
+      margin-top: 12px;
+      font-size: 14px;
+      color: #777;
+    }
+
+    .stats a {
+      color: #0073b1;
+      text-decoration: none;
+    }
+
+    .old-job {
+      position: absolute;
+      top: -50px;
+      /* left: 30px; */
+      background: #fff;
+      border: 1px solid #eee;
+      padding: 12px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    }
+
+    .old-job .email {
+      font-size: 12px;
+      color: #777;
+    }
+
+    .outdated-badge {
+      margin-left: auto;
+      background: #ffdddd;
+      color: #b00020;
+      font-size: 11px;
+      padding: 4px 8px;
+      border-radius: 8px;
+    }
+
+    .brand-icons {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 20px;
+      align-items: center;
+    }
+
+    .brand-icons img {
+      height: 30px;
+    }
+
+    /* footer section start */
+    .footer {
+   
+      display: flex;
+      justify-content:space-evenly;
+      align-items:center;
+      font-size: 14px;
+      color: #161212;
+      font-weight: 500;
+      
+      
+    }
+
+    .footer-div {
+      span{
+        font-size: 3em;
+         text-align: center;
+         margin-left: 12px;
+       
+      }
+       sub{
+          font-size:2em;
+        }
+        p{
+          font-weight: 200;
+          text-align: center;
+        }
+      
+    }
+
+
+  /* Responsive */
+@media (min-width: 300px) and (max-width: 756px) {
+      .card-left-text {
+        position: absolute;
+        left:10% !important;
+   
+   }
+   .card-right-text {
+        position: absolute;
+        left:10% !important;   
+   }
+ .old-job {
+  gap:22px !important;
+
+
+ }
+    .card-container {
+     
+      width: 500px !important;
+      
+    }
+
+  }
